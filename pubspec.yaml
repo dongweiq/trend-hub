@@ -1,0 +1,25 @@
+name: trend_hub
+description: "TrendHub 热点选题聚合台：多平台热榜聚合 + 选题库，桌面与移动客户端。"
+publish_to: 'none'
+version: 0.2.2+3
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
